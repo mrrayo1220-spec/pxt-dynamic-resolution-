@@ -1,0 +1,16 @@
+{
+    "name": "dynamic-resolution",
+    "version": "0.2.0",
+    "description": "Custom numeric virtual-resolution settings for MakeCode Arcade.",
+    "dependencies": {
+        "device": "*"
+    },
+    "files": [
+        "main.ts",
+        "README.md"
+    ],
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "tsprj"
+}
